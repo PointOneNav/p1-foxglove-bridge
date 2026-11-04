@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "p1-foxglove-bridge"
+version = "0.1.0"
+description = "Visualize Point One FusionEngine pose data in Foxglove, live or from recorded logs."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+dependencies = ["fusion-engine-client>=1.28", "foxglove-sdk>=0.30"]
+
+[project.scripts]
+p1-foxglove-live = "p1_foxglove_bridge.live:main"
+p1-foxglove-convert = "p1_foxglove_bridge.convert:main"
